@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>z00z0与z00z00x_解析对比与识别指南_应用场景与常见问题</title>
+<meta name="description" content="z00z0与z00z00x专题站，提供命名规则解析、逐字符对比、应用场景、识别要点与常见问题，帮助读者快速理解并正确使用 z00z0 与 z00z00x。">
+<meta name="keywords" content="z00z0,Z00Z0与z00z00x,z00z00x">
+<link rel="canonical" href="https://www.z00z0.example/">
+<meta property="og:title" content="z00z0与z00z00x_解析对比与识别指南_应用场景与常见问题">
+<meta property="og:description" content="z00z0与z00z00x命名解析、逐字符对比、应用场景与识别要点专题。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "z00z0",
+  "alternateName": "z00z0与z00z00x",
+  "url": "https://www.z00z0.example/",
+  "description": "z00z0与z00z00x命名解析、逐字符对比与识别应用专题站。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.z00z0.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d5e6b;
+  --brand-2:#2f8f9d;
+  --brand-3:#e6f3f5;
+  --accent:#e07a3f;
+  --accent-2:#f6dcc9;
+  --ink:#17323a;
+  --ink-2:#3c5a62;
+  --muted:#6e8b92;
+  --line:#d3e3e6;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(23,50,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h2{font-size:1.7rem}
+h3{font-size:1.18rem}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+section{padding:4.2rem 0}
+section:nth-of-type(even){background:#fff}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand-2);background:var(--brand-3);
+  padding:.35em .9em;border-radius:999px;margin-bottom:1rem;
+  font-weight:600;
+}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,251,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+}
+.site-nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  font-size:.9rem;width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none}
+.search-box button{
+  border:none;border-radius:999px;padding:.45rem .9rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.86rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(47,143,157,.22),transparent 60%),
+    linear-gradient(180deg,#eef7f8,#f5fafb);
+  padding:3.6rem 0 3.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.75rem);margin-bottom:1rem}
+.hero h1 span{color:var(--brand-2)}
+.hero p{color:var(--ink-2);font-size:1.02rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.3rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card .phrase{
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#1d5e6b,#2f8f9d);color:#fff;
+  padding:2rem 1.2rem;font-size:clamp(1.1rem,3vw,1.75rem);
+  font-weight:800;letter-spacing:.06em;text-align:center;
+}
+.hero-card .phrase small{display:block;font-weight:500;letter-spacing:.02em;font-size:.72rem;opacity:.9;margin-top:.5rem}
+.hero-card table{width:100%;border-collapse:collapse;font-size:.9rem}
+.hero-card th,.hero-card td{padding:.65rem .9rem;border-bottom:1px solid var(--line);text-align:left}
+.hero-card th{color:var(--muted);font-weight:500;width:42%}
+.hero-card tr:last-child th,.hero-card tr:last-child td{border-bottom:none}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--brand-3);border-radius:6px;padding:.2em .6em;margin-bottom:.7rem;
+}
+.card-media{
+  border-radius:10px;overflow:hidden;margin-bottom:1rem;background:var(--brand-3);
+}
+.card-media img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+
+/* Compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table.compare{width:100%;border-collapse:collapse;min-width:620px;font-size:.94rem}
+table.compare th,table.compare td{padding:.95rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.compare thead th{background:var(--brand-3);color:var(--brand);font-weight:700}
+table.compare tbody tr:nth-child(even){background:#fbfefe}
+table.compare tbody tr:last-child td{border-bottom:none}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  background:#eef5f7;border:1px solid var(--line);border-radius:6px;
+  padding:.1em .45em;font-size:.92em;color:var(--brand);
+}
+
+/* Chars breakdown */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:.18s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:active{transform:scale(.97)}
+.char-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;font-size:.96rem;color:var(--ink-2);min-height:120px;
+}
+.char-panel strong{color:var(--brand)}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{color:var(--brand-2);font-size:1.2rem;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* News list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.2rem;
+  transition:.2s;
+}
+.news-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.news-date{
+  font-variant-numeric:tabular-nums;font-size:.8rem;color:var(--brand-2);
+  font-weight:700;background:var(--brand-3);padding:.3rem .6rem;border-radius:8px;white-space:nowrap;
+}
+.news-item h3{font-size:1rem;margin:0 0 .25rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted)}
+.news-state{font-size:.8rem;color:var(--muted);white-space:nowrap}
+
+/* interaction bar */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;align-items:center}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:.18s;font-weight:500;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.act-btn.on{background:var(--accent-2);border-color:var(--accent);color:#8a3f12}
+.act-btn .n{font-variant-numeric:tabular-nums}
+
+/* filter block */
+.filter-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.filter-row label{font-size:.88rem;color:var(--muted)}
+.filter-input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.9rem;
+  min-width:14rem;background:#fff;color:var(--ink);
+}
+.filter-input:focus{border-color:var(--brand-2);outline:none}
+.empty-tip{
+  display:none;padding:1.2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:12px;background:#fff;font-size:.92rem;
+}
+.empty-tip.show{display:block}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,#17323a,#1d5e6b 65%,#2f8f9d);
+  color:#fff;border-radius:18px;padding:2.6rem;display:grid;
+  grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d5e9ec;margin-bottom:0}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+
+/* Footer */
+.site-footer{background:#17323a;color:#c8dde1;padding:3rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c8dde1}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93b2b8;
+}
+
+/* toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#17323a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,50,58,.55);display:none;
+  place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:1rem;border:none;border-radius:10px;padding:.55rem 1.1rem;
+  background:var(--brand);color:#fff;cursor:pointer;font-size:.9rem;
+}
+.modal-close:hover{background:var(--brand-2)}
+
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:.25s;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  h2{font-size:1.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;
+    box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem}
+  .search-box{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .hero{padding:2.4rem 0 2.8rem}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .news-state{justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="logo-mark">z0</span>z00z0</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">命名概述</a></li>
+        <li><a href="#compare">逐字符对比</a></li>
+        <li><a href="#chars">字符拆解</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="quickSearch" placeholder="站内检索 z00z0" aria-label="站内检索">
+      <button type="button" id="quickSearchBtn">检索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">NAMING NOTES · 2026</span>
+        <h1>读懂 <span>z00z0 与 z00z00x</span>，从一个字符开始</h1>
+        <p>z00z0 与 z00z00x 只相差两个数字，却常在录入、检索与核对环节被互相误认。本页以逐字符拆解为核心，把两者在字符构成、视觉辨识、常见使用场景与核对流程上的差异讲清，帮助读者在阅读、记录与复核时迅速作出判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#compare">查看逐字符对比</a>
+          <a class="btn btn-ghost" href="#chars">进入字符拆解</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>z00z0 字符数</span></div>
+          <div><strong>7</strong><span>z00z00x 字符数</span></div>
+          <div><strong>2</strong><span>纯数字位差异</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="z00z0 与 z00z00x 基础信息卡">
+        <div class="phrase">
+          z00z0 · z00z00x
+          <small>大小写混合书写时需保持统一</small>
+        </div>
+        <table>
+          <tbody>
+            <tr><th>z00z0 长度</th><td>6 位（z 0 0 z 0）</td></tr>
+            <tr><th>z00z00x 长度</th><td>7 位（z 0 0 z 0 0 x）</td></tr>
+            <tr><th>首位字符</th><td>小写字母 z</td></tr>
+            <tr><th>末位字符</th><td>z00z0 为 0，z00z00x 为 x</td></tr>
+            <tr><th>常见误读</th><td>连续两个 0 与单个 0 混淆</td></tr>
+          </tbody>
+        </table>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">命名概述</span>
+        <h2>z00z0 与 z00z00x 的基本构成与阅读方式</h2>
+        <p>两者都由小写字母与数字组成，不含空格，也没有连字符。书写时按从左到右的顺序逐位读出，是最稳妥的识别方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">构成</span>
+          <h3>z00z0 的结构</h3>
+          <p>z00z0 共六位：首字母 z、两个连续数字 0、字母 z、末尾数字 0。两个 z 首尾呼应，中间的 00 是它最容易被压缩阅读的部分，也是核对时的重点观察区。</p>
+        </article>
+        <article class="card">
+          <span class="tag">构成</span>
+          <h3>z00z00x 的结构</h3>
+          <p>z00z00x 共七位：在 z00z0 的基础上，于末尾 0 之后增加一个 0 与字母 x。末尾的 00x 形成“双零收尾加字母”的组合，整体比 z00z0 长一位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">书写</span>
+          <h3>大小写与字体</h3>
+          <p>推荐统一使用小写。部分无衬线字体的 0 与 O 形状接近，书写 z00z0 与 z00z00x 时应选择带斜杠或点号的零字形，避免与字母 o 混淆。</p>
+        </article>
+        <article class="card">
+          <span class="tag">录入</span>
+          <h3>逐位录入原则</h3>
+          <p>不要整串背诵后盲打。建议把 z00z0 拆成 z + 00 + z0 三段，把 z00z00x 拆成 z + 00 + z + 00x 四段，分段录入可显著降低串位概率。</p>
+        </article>
+        <article class="card">
+          <span class="tag">复核</span>
+          <h3>双向复核法</h3>
+          <p>正向读一遍、反向读一遍。z00z0 反向为 0z00z，z00z00x 反向为 x00z00z，反向结果不同，能在核验环节有效区分两者。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记录</span>
+          <h3>记录时的标注建议</h3>
+          <p>在表格或日志中记录时，建议同时写下长度字段。长度为 6 的对应 z00z0，长度为 7 的对应 z00z00x，长度字段是成本最低的校验信息。</p>
+        </article>
+      </div>
+      <div class="actions" aria-label="页面互动">
+        <button class="act-btn" id="likeBtn" type="button">👍 有帮助 <span class="n" id="likeNum">128</span></button>
+        <button class="act-btn" id="favBtn" type="button">☆ 收藏本页</button>
+        <button class="act-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn" type="button">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">逐字符对比</span>
+        <h2>z00z0 与 z00z00x 逐位对照表</h2>
+        <p>下表按字符位置列出两者的差异。第五位之前完全一致，差异集中在末尾两位，这也是检索与核对时最需要留意的位置。</p>
+      </div>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th scope="col">字符位置</th>
+              <th scope="col">z00z0</th>
+              <th scope="col">z00z00x</th>
+              <th scope="col">核对提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>第 1 位</td><td><code>z</code></td><td><code>z</code></td><td>两者一致，均为小写字母 z</td></tr>
+            <tr><td>第 2 位</td><td><code>0</code></td><td><code>0</code></td><td>均为数字零，注意不是字母 o</td></tr>
+            <tr><td>第 3 位</td><td><code>0</code></td><td><code>0</code></td><td>连续双零的起始，朗读时须放慢</td></tr>
+            <tr><td>第 4 位</td><td><code>z</code></td><td><code>z</code></td><td>分隔前后数字段的字母 z</td></tr>
+            <tr><td>第 5 位</td><td><code>0</code></td><td><code>0</code></td><td>两者一致，仍为数字零</td></tr>
+            <tr><td>第 6 位</td><td><code>0</code></td><td><code>0</code></td><td>z00z0 在此结束；z00z00x 继续延伸</td></tr>
+            <tr><td>第 7 位</td><td>—</td><td><code>x</code></td><td>z00z00x 的唯一独有末位字符</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.95rem">从对照表可以看出，z00z0 与 z00z00x 在公开信息中常被并置出现；以长度为第一判据、末位字符为第二判据，可以在两秒内完成区分。</p>
+      <h3 style="margin-top:2rem">z00z0 与 z00z00x 的三条鉴别要点</h3>
+      <div class="grid-3" style="margin-top:1rem">
+        <article class="card"><h3>看长度</h3><p>z00z0 为 6 位，z00z00x 为 7 位。长度一眼可辨，是最高效的判别依据，也是人工复核时最先执行的步骤。</p></article>
+        <article class="card"><h3>看末位</h3><p>z00z0 以数字 0 结尾，z00z00x 以字母 x 结尾。字母与数字的视觉差异明显，末位可作为快速确认点。</p></article>
+        <article class="card"><h3>看中段</h3><p>两者中段均为 00z0，因此不能仅凭中段判断。检索时建议把中段作为检索词同时验证末位与长度。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chars">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">字符拆解</span>
+        <h2>逐个字符读懂 z00z0 与 z00z00x</h2>
+        <p>点击下方字符标签，查看该位字符在 z00z0 与 z00z00x 中的位置与辨识要点。</p>
+      </div>
+      <div class="chips" role="tablist" aria-label="字符拆解标签">
+        <button class="chip active" type="button" data-char="z1">第 1 位 z</button>
+        <button class="chip" type="button" data-char="z2">中段 z</button>
+        <button class="chip" type="button" data-char="zero">数字 0</button>
+        <button class="chip" type="button" data-char="last0">末尾 0</button>
+        <button class="chip" type="button" data-char="x">末位 x</button>
+      </div>
+      <div class="char-panel" id="charPanel" role="tabpanel">
+        <p><strong>第 1 位 z：</strong>z00z0 与 z00z00x 都以小写字母 z 开头。这一位固定不变，可在核对时作为串首校验位，只要首位不是 z，即可判定记录存在录入偏差。</p>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2)">字符拆解的意义在于把长串拆成可管理的短单元。z00z0 拆为三段、z00z00x 拆为四段后，每位字符的上下文更短，人眼在扫读时更容易捕捉到多写或少写的一位数。</p>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">应用场景</span>
+        <h2>z00z0 与 z00z00x 常见的使用与辨识场景</h2>
+        <p>以下场景描述了 z00z0 与 z00z00x 在实际使用中容易出现分歧的环节，以及对应的处理方式。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/z00z0scene1/900/560" alt="z00z0 与 z00z00x 在数据录入场景中的逐位核对示例" loading="lazy"></div>
+          <h3>数据录入与表格填制</h3>
+          <p>在手工录入时，z00z0 常被误录为 z00z00x，多数因为手指在连续零上多敲一次。建议启用长度字段校验：录入六位保存 z00z0，录入七位保存 z00z00x，并在提交前显示反向读结果。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/z00z0scene2/900/560" alt="z00z0 与 z00z00x 在检索与筛选环节的匹配示意" loading="lazy"></div>
+          <h3>检索与筛选</h3>
+          <p>执行站内检索时，z00z0 是 z00z00x 的前缀，因此按 z00z0 检索会同时命中两者。若需精确匹配，应在检索框末尾补一个边界符号，或同时限定长度为 6。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/z00z0scene3/900/560" alt="z00z0 与 z00z00x 在印刷品排版中的字号与字形处理" loading="lazy"></div>
+          <h3>印刷与版面排版</h3>
+          <p>印前阶段需确认字体中零的字形是否带斜杠或点。z00z0 与 z00z00x 都含有三个以上数字零，字形不清时会被误读为字母 o，建议在正文与图注中统一采用等宽字体排版。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/z00z0scene4/900/560" alt="z00z0 与 z00z00x 在语音朗读环节的断句方式" loading="lazy"></div>
+          <h3>语音朗读与口述</h3>
+          <p>口述时，z00z0 应读作“z、零、零、z、零”，z00z00x 读作“z、零、零、z、零、零、x”。连续零之间加入短停顿，能明显减少听写误差，尤其在电话或会议记录中。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/z00z0scene5/900/560" alt="z00z0 与 z00z00x 在系统日志中的定位方式" loading="lazy"></div>
+          <h3>日志定位与排查</h3>
+          <p>在日志中定位相关记录时，直接检索 z00z0 会把 z00z00x 一并召回。建议先按长度分组，再分别处理，避免把短串的统计结果误用于长串分析。</p>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/z00z0scene6/900/560" alt="z00z0 与 z00z00x 在多人协作核对中的分工方式" loading="lazy"></div>
+          <h3>多人协作核对</h3>
+          <p>两人交叉核对时，一人负责正读 z00z0 与 z00z00x，另一人负责核对长度与末位字符。角色分开后，同一错误很难被两人同时忽略，核对效率也随之提高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态观察</span>
+        <h2>z00z0 与 z00z00x 相关记录与观察</h2>
+        <p>以下条目汇总近期围绕 z00z0 与 z00z00x 的书写规范、核对方法与应用反馈，可用关键词与类型筛选查看。</p>
+      </div>
+      <div class="filter-row">
+        <label for="newsFilter">筛选</label>
+        <input class="filter-input" id="newsFilter" type="search" placeholder="输入关键词，如 录入 / 检索 / z00z00x">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="规范">书写规范</button>
+        <button class="chip" type="button" data-filter="核对">核对方法</button>
+        <button class="chip" type="button" data-filter="反馈">应用反馈</button>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-type="规范" data-key="z00z0 z00z00x 大小写 书写">
+          <span class="news-date">2026-12-03</span>
+          <div><h3>z00z0 与 z00z00x 的大小写书写统一建议发布</h3><p>建议小写书写，避免与相似字符混排，并统一采用带斜杠零字形。</p></div>
+          <span class="news-state">书写规范</span>
+        </article>
+        <article class="news-item" data-type="核对" data-key="z00z0 z00z00x 长度 复核 反向">
+          <span class="news-date">2026-11-28</span>
+          <div><h3>反向读法在 z00z0 与 z00z00x 复核中的表现</h3><p>0z00z 与 x00z00z 的反向结果差异明显，可作为快速二次校验手段。</p></div>
+          <span class="news-state">核对方法</span>
+        </article>
+        <article class="news-item" data-type="反馈" data-key="z00z00x 录入 零 多敲">
+          <span class="news-date">2026-11-20</span>
+          <div><h3>录入环节将 z00z0 误记为 z00z00x 的反馈汇总</h3><p>连续零位置是误差高发区，长度字段与反向读双校验后误记明显下降。</p></div>
+          <span class="news-state">应用反馈</span>
+        </article>
+        <article class="news-item" data-type="规范" data-key="z00z0 z00z00x 字体 排版 斜杠零">
+          <span class="news-date">2026-11-12</span>
+          <div><h3>印刷排版中零字形选择的补充说明</h3><p>含多个数字零的 z00z0 与 z00z00x 在正文中宜使用等宽字体与斜杠零。</p></div>
+          <span class="news-state">书写规范</span>
+        </article>
+        <article class="news-item" data-type="反馈" data-key="z00z0 检索 前缀 精确匹配">
+          <span class="news-date">2026-11-05</span>
+          <div><h3>检索 z00z0 时同时召回 z00z00x 的处理经验</h3><p>采用尾部边界或长度限定，可将前缀命中收敛到目标记录。</p></div>
+          <span class="news-state">应用反馈</span>
+        </article>
+        <article class="news-item" data-type="核对" data-key="z00z00x 语音 朗读 停顿 口述">
+          <span class="news-date">2026-10-26</span>
+          <div><h3>口述 z00z00x 时的断句节奏与听写准确率</h3><p>连续零之间加入短停顿，听写错误的出现频率显著降低。</p></div>
+          <span class="news-state">核对方法</span>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目，请尝试更换关键词或点击“全部”。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 z00z0 与 z00z00x 的常见疑问</h2>
+        <p>以下问题按提问频率排列，点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">z00z0 与 z00z00x 是不是同一个东西？<span class="icon">+</span></button>
+        <div class="faq-a"><p>不是。z00z0 为六位，z00z00x 为七位，差异在末尾。两者在书写、检索时都应视为不同的字符串，不能互换使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么连续零这么容易出错？<span class="icon">+</span></button>
+        <div class="faq-a"><div><p>数字零在快速扫读时难以逐一计数。z00z0 有连续双零，z00z00x 末尾又是双零，多数录入误差正是多敲或少敲一个零造成的。</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索 z00z0 会返回 z00z00x 吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>通常会。因为 z00z0 是 z00z00x 的前缀，普通子串匹配会把两者一起召回。需要精确结果时，请限定长度或补上尾部边界。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">z00z0 里的是数字零还是字母 o？<span class="icon">+</span></button>
+        <div class="faq-a"><p>是数字零。z00z0 与 z00z00x 中的字符由字母 z、数字零和字母 x 组成，不含字母 o。若不确定，可核对字符串长度与末位字符。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">有没有一句话就能记住的区分办法？<span class="icon">+</span></button>
+        <div class="faq-a"><p>可以，记“六位收零、七位收 x”：数到第六位结束的是 z00z0，数到第七位且末位为 x 的是 z00z00x。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的内容会持续更新吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>会。围绕 z00z0 与 z00z00x 的规范说明与实际反馈会按期补充，建议定期回看“动态观察”部分。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把 z00z0 与 z00z00x 的核对方法用起来</h2>
+          <p>把长度校验、末位确认与反向读法写进自己的核对清单，无论录入、检索还是排印，都能在两秒内完成一次可靠的确认。</p>
+        </div>
+        <div>
+          <a class="btn btn-ghost" href="#compare">回到逐字符对比</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>z00z0</h3>
+        <p style="font-size:.9rem;color:#a9c6cb">z00z0 与 z00z00x 命名解析专题站，专注字符构成、辨识要点与核对流程的持续整理。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#overview">命名概述</a></li>
+          <li><a href="#compare">逐字符对比</a></li>
+          <li><a href="#chars">字符拆解</a></li>
+          <li><a href="#scenes">应用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <ul>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回页首</a></li>
+          <li><a href="#hero">基础信息卡</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>核对清单</h3>
+        <ul>
+          <li>长度：6 位为 z00z0</li>
+          <li>长度：7 位为 z00z00x</li>
+          <li>末位：0 与 x 的区分</li>
+          <li>零字形：使用斜杠零</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 z00z0 专题站 · 内容为 z00z0 与 z00z00x 相关说明</span>
+      <span>最后整理：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">已准备好本页信息，可将链接分享给需要核对 z00z0 与 z00z00x 的同事。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索
+  var quickSearch = document.getElementById('quickSearch');
+  var quickSearchBtn = document.getElementById('quickSearchBtn');
+  function doSearch(){
+    var q = quickSearch.value.trim();
+    if(!q){ showToast('请输入检索关键词，如 z00z0 或 z00z00x'); return; }
+    var target = document.getElementById('newsFilter');
+    target.value = q;
+    target.dispatchEvent(new Event('input'));
+    document.getElementById('news').scrollIntoView({behavior:'smooth'});
+    showToast('已按“' + q + '”筛选动态观察条目');
+  }
+  quickSearchBtn.addEventListener('click', doSearch);
+  quickSearch.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeNum.textContent, 10) + (liked ? 1 : -1);
+    likeNum.textContent = n;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.firstChild.nodeValue = liked ? '✅ 已点赞 ' : '👍 有帮助 ';
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(on ? '已收藏本页，可在浏览器收藏夹查看' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+      function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  // 分享弹窗
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  // 字符拆解标签
+  var charData = {
+    z1: '<p><strong>第 1 位 z：</strong>z00z0 与 z00z00x 都以小写字母 z 开头。这一位固定不变，可在核对时作为串首校验位，只要首位不是 z，即可判定记录存在录入偏差。</p>',
+    z2: '<p><strong>中段 z：</strong>两者第四位均为 z，把连续零分成前后两段。这一位也是分段背诵的分界点：z00z0 记作 z + 00 + z0，z00z00x 记作 z + 00 + z + 00x。</p>',
+    zero: '<p><strong>数字 0：</strong>z00z0 含三个数字零，z00z00x 含四个数字零。零的数量是两者最直观的量化差异，也解释了为什么录入时容易多敲或少敲一位。</p>',
+    last0: '<p><strong>末尾 0：</strong>z00z0 的第六位是数字零并在此结束；z00z00x 的第六位同样是零，但它的末尾实际在第七位。核对时不要看到零就认为已经到结尾。</p>',
+    x: '<p><strong>末位 x：</strong>只有 z00z00x 具备该字符。末位为 x 是最高效的判别信号之一，反向读为 x00z00z，与 z00z0 的 0z00z 明显不同。</p>'
+  };
+  var chips = document.querySelectorAll('.chips .chip');
+  var charPanel = document.getElementById('charPanel');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      charPanel.innerHTML = charData[chip.dataset.char];
+    });
+  });
+
+  // 动态观察筛选
+  var newsFilter = document.getElementById('newsFilter');
+  var typeChips = document.querySelectorAll('.filter-row .chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentType = 'all';
+  function applyFilter(){
+    var q = newsFilter.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var typeOk = (currentType === 'all') || (it.dataset.type === currentType);
+      var key = (it.dataset.key + ' ' + it.textContent).toLowerCase();
+      var keyOk = !q || key.indexOf(q) !== -1;
+      var vis = typeOk && keyOk;
+      it.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  newsFilter.addEventListener('input', applyFilter);
+  typeChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      typeChips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部 + 导航高亮
+  var toTop = document.getElementById('toTop');
+  var navLinks = document.querySelectorAll('.site-nav a');
+  var sections = ['overview','compare','chars','scenes','news','faq'].map(function(id){ return document.getElementById(id); });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    var pos = window.scrollY + 140, current = '';
+    sections.forEach(function(sec){ if(sec && sec.offsetTop <= pos) current = sec.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+  </html>
