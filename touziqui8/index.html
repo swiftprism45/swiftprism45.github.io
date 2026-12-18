@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>偷自区I8_偷自区I8官网首页_偷自区I8品牌资讯</title>
+<meta name="description" content="偷自区I8品牌官方网站，汇集偷自区I8的最新资讯、产品服务、品牌故事与常见问题解答，提供清晰可信的官方信息与服务入口。">
+<meta name="keywords" content="偷自区I8,偷自区I8官网,偷自区I8资讯">
+<meta name="theme-color" content="#123447">
+<style>
+:root{
+  --brand:#156d8a;
+  --brand-deep:#0d3b4e;
+  --brand-soft:#e4f1f5;
+  --accent:#d9822b;
+  --ink:#1b2a33;
+  --muted:#50646f;
+  --line:#d5e0e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(13,59,78,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.55rem .8rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;color:var(--ink);
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);
+}
+@media (max-width:900px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.5rem 1rem 1rem}
+  nav.main a{padding:.75rem .8rem}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0d3b4e 0%,#156d8a 62%,#1f8aa8 100%);
+  color:#fff;padding:4rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4vw,2.85rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero p{color:#d6ebf2;margin:0 0 1.4rem;font-size:1.02rem;max-width:46ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#eaf6fa;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c1711d;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,130,43,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;transform:translateY(-2px)}
+.hero-art{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1rem;box-shadow:0 18px 40px rgba(0,0,0,.18);
+}
+.hero-art img{border-radius:14px;aspect-ratio:16/11;object-fit:cover}
+@media (max-width:860px){
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+
+/* common section */
+section{padding:3.2rem 0}
+section.alt{background:#fff}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .55rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* cards */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd6e0}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+
+/* intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:var(--brand-soft);border-radius:12px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* news filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink);font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.news-card img{aspect-ratio:16/9;object-fit:cover}
+.news-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.news-meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.04em;margin-bottom:.35rem}
+.news-body h3{font-size:1.05rem;margin:0 0 .5rem}
+.news-body p{flex:1}
+.news-actions{display:flex;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a85f14}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-hint{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+@media (max-width:960px){#newsGrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){#newsGrid{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#0d3b4e,#156d8a);
+  color:#fff;border-radius:20px;padding:2.6rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.cta p{color:#cfe7ef;max-width:56ch;margin:0 auto 1.5rem}
+.inline-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.inline-form input{
+  padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;min-width:260px;font-size:.95rem;
+}
+.inline-form input::placeholder{color:#bcd9e3}
+.inline-form input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2)}
+.form-msg{font-size:.88rem;color:#ffd9b0;margin-top:.8rem;min-height:1.2em}
+
+/* footer */
+footer.site{background:#0b2b3a;color:#b9d2dc;padding:3rem 0 1.5rem;margin-top:0}
+footer.site a{color:#d9edf4}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8fb2bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(13,59,78,.3);opacity:0;transform:translateY(10px);
+  transition:all .25s ease;z-index:70;
+}
+#toTop.show{opacity:1;transform:translateY(0)}
+#toTop:hover{background:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <div class="logo">偷自区<span>I8</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#stories">应用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffc78a">Official Brand Site</span>
+        <h1>偷自区I8：以清晰、可信与长期主义重塑品牌官网体验</h1>
+        <p>偷自区I8 是一家专注品牌服务与内容运营的机构，围绕品牌官网、内容资讯、产品服务与用户沟通，构建可持续的线上品牌资产。我们相信，好品牌需要被看见，也需要被正确理解。</p>
+        <div class="tag-row">
+          <span class="tag">品牌官网建设</span>
+          <span class="tag">内容运营</span>
+          <span class="tag">用户体验</span>
+          <span class="tag">数字化咨询</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">预约品牌咨询</a>
+          <a class="btn btn-ghost" href="#news">浏览最新资讯</a>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="偷自区I8品牌团队在现代办公空间讨论官网设计方案" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Brand Story</span>
+          <h2>关于偷自区I8：做品牌长期主义的同行者</h2>
+          <p>偷自区I8 起步于一次关于“品牌如何被认真讲述”的讨论。我们看到太多企业拥有扎实的产品与真诚的服务，却在线上缺少一个能够完整表达自己的窗口。于是，偷自区I8 以官方网站为起点，把品牌定位、内容结构、视觉表达与用户路径整合为一次系统性的梳理。</p>
+          <p>在偷自区I8 看来，官网不是一张静态的名片，而是品牌与用户持续对话的场所。每一次更新、每一篇资讯、每一个问答条目，都是信任累积的过程。我们更愿意用稳妥、透明、可验证的方式，帮助品牌把复杂的信息讲清楚。</p>
+          <div class="stat-row">
+            <div class="stat"><b>320+</b><span>服务项目累计</span></div>
+            <div class="stat"><b>98%</b><span>客户续约意愿</span></div>
+            <div class="stat"><b>7 年</b><span>品牌运营经验</span></div>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="偷自区I8协作团队在会议桌前梳理品牌内容结构" loading="lazy" width="900" height="640">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">What We Do</span>
+        <h2>偷自区I8 的核心服务与能力</h2>
+        <p>围绕品牌线上表达与用户沟通，偷自区I8 提供从策略到落地的完整服务体系，帮助品牌在信息碎片化的环境中保持统一而清晰的声音。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>品牌官网策划</h3>
+          <p>梳理品牌定位与业务结构，规划页面层级、信息顺序与转化路径，让访客在最短时间内理解品牌价值。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>内容体系搭建</h3>
+          <p>建立稳定的资讯、案例与问答内容栏目，配合关键词策略与语义结构，提升页面可读性与搜索表现。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>视觉与交互设计</h3>
+          <p>以克制的配色与清晰的层级塑造品牌气质，并针对移动端优先的阅读习惯优化交互细节与动效节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>数据与持续优化</h3>
+          <p>通过访问路径、停留时长与反馈收集，持续调整内容重点与页面表达，让官网保持长期可用与可维护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Latest News</span>
+        <h2>偷自区I8 最新资讯与动态</h2>
+        <p>汇总偷自区I8 在品牌建设、内容运营与用户体验方面的观察与更新。点击标签可筛选，点赞与收藏会在本地即时记录你的偏好啊。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌观察</button>
+        <button class="chip" data-filter="content">内容运营</button>
+        <button class="chip" data-filter="ux">用户体验</button>
+        <button class="chip" data-filter="event">活动动态</button>
+      </div>
+
+      <div class="grid grid-3" id="newsGrid">
+        <article class="card news-card" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="偷自区I8品牌定位工作坊现场的白板与讨论记录" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta">品牌观察 · 2026-11-28</div>
+            <h3>品牌定位的三个常见误区与修正思路</h3>
+            <p>偷自区I8 在近期项目复盘中总结，许多品牌在定位阶段容易陷入“什么都想说”的困境，导致访客难以抓住重点。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" data-like="12">👍 赞 <span class="n">12</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="content">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="偷自区I8内容团队整理的资讯栏目规划文档" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta">内容运营 · 2026-11-19</div>
+            <h3>如何让官网资讯栏目保持稳定更新</h3>
+            <p>内容更新不只是数量问题。偷自区I8 建议为资讯栏目设定清晰的主题边界与编辑规范，减少无效信息堆积。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" data-like="9">👍 赞 <span class="n">9</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="ux">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="偷自区I8设计师在手机上检查官网移动端阅读体验" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta">用户体验 · 2026-11-10</div>
+            <h3>移动端优先：重新理解官网的阅读场景</h3>
+            <p>大多数用户第一次接触品牌官网发生在手机屏幕上。偷自区I8 在设计中坚持移动端优先，保证信息层级在小屏上同样清晰。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" data-like="15">👍 赞 <span class="n">15</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="偷自区I8年度品牌交流会现场的听众与分享嘉宾" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta">活动动态 · 2026-12-01</div>
+            <h3>偷自区I8 年度品牌交流会顺利举办</h3>
+            <p>本次交流会围绕官网内容如何支撑品牌信任展开，多位合作伙伴分享了各自在内容维护与用户沟通上的实践体会。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" data-like="21">👍 赞 <span class="n">21</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="偷自区I8团队围绕品牌视觉规范进行讨论" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta">品牌观察 · 2026-10-26</div>
+            <h3>克制的视觉表达为何更有说服力</h3>
+            <p>过度装饰容易分散注意力。偷自区I8 更倾向于用统一的品牌色、明确的字级和留白，构建稳定可信的阅读体验。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" data-like="7">👍 赞 <span class="n">7</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="content">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="偷自区I8编辑在核对长尾关键词与页面内容一致性" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <div class="news-meta">内容运营 · 2026-10-15</div>
+            <h3>长尾关键词如何自然融入品牌页面</h3>
+            <p>关键词不是堆砌的数字游戏。偷自区I8 主张在标题、正文、图片说明与页脚中自然分布，保持阅读流畅与语义完整。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" data-like="11">👍 赞 <span class="n">11</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-hint" id="emptyHint" hidden>该标签下暂无内容，试试切换其他分类吧。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Scenarios</span>
+        <h2>偷自区I8 在不同场景中的实践</h2>
+        <p>不同的业务阶段，官网承担的角色并不相同。偷自区I8 依据品牌所处阶段，匹配相应的内容结构与服务重点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>新品牌上线</h3>
+          <p>当品牌刚从零起步，官网需要先回答“我是谁、我提供什么、为什么值得信任”。偷自区I8 会协助完成基础定位与首版内容框架，确保信息真实、边界清晰。</p>
+        </article>
+        <article class="card">
+          <h3>业务升级阶段</h3>
+          <p>产品线扩展后，旧有页面容易显得零散。偷自区I8 通过重新划分栏目与梳理服务说明，让新增业务在既有品牌语境中自然生长。</p>
+        </article>
+        <article class="card">
+          <h3>品牌长期维护</h3>
+          <p>官网内容需要持续维护。偷自区I8 提供资讯更新节奏建议与内容复核机制，帮助团队在日常运营中保持页面质量与一致性。</p>
+        </article>
+      </div>
+      <div style="margin-top:2rem">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=70" alt="偷自区I8团队与客户共同评审官网内容框架" loading="lazy" width="1200" height="560" style="border-radius:var(--radius);box-shadow:var(--shadow)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于偷自区I8 的常见问题</h2>
+        <p>以下问题整理自偷自区I8 与客户沟通中的高频疑问，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">偷自区I8 主要服务哪些类型的客户？</button>
+          <div class="faq-a"><p>偷自区I8 主要服务希望把品牌讲清楚的企业与机构，包括初创品牌、成长型企业以及需要更新线上表达的成熟组织。无论规模大小，我们都会从内容结构的合理性出发制定方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">一个品牌官网项目通常需要多长时间？</button>
+          <div class="faq-a"><p>根据内容准备程度与栏目复杂度，常见周期在两到六周之间。偷自区I8 会在启动阶段明确各阶段交付物，减少反复沟通带来的时间损耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">偷自区I8 如何保证页面内容的真实性？</button>
+          <div class="faq-a"><p>所有对外发布的内容均基于品牌方确认的事实与资料。偷自区I8 在编辑过程中会区分观察、建议与事实，避免使用无法验证的表述。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">官网上线后还需要持续维护吗？</button>
+          <div class="faq-a"><p>需要。偷自区I8 建议保持稳定的资讯更新与季度内容复核，让页面表达与业务现状同步，同时提升搜索与阅读体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何与偷自区I8 取得联系？</button>
+          <div class="faq-a"><p>可以通过本页底部的联系表单或页脚中的联系方式与我们沟通。我们会在收到需求后的两个工作日内给出初步回应。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>与偷自区I8 一起，把品牌讲得更清楚</h2>
+        <p>留下你的联系方式，偷自区I8 顾问会在两个工作日内与你联系，提供品牌官网与内容运营方向的初步建议。</p>
+        <form class="inline-form" id="contactForm" novalidate>
+          <label for="ctaEmail" style="position:absolute;left:-9999px">邮箱或手机号</label>
+          <input id="ctaEmail" type="text" placeholder="输入邮箱或手机号" autocomplete="email">
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>偷自区I8</h4>
+        <p style="font-size:.9rem;margin:0 0 .8rem">偷自区I8 专注品牌官网、内容运营与用户体验的系统化服务，帮助品牌建立清晰可信的线上表达。</p>
+        <p style="font-size:.88rem;margin:0">服务时间：周一至周五 9:00–18:00</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li>品牌官网策划</li>
+          <li>内容体系搭建</li>
+          <li>视觉与交互设计</li>
+          <li>数据与持续优化</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系偷自区I8</h4>
+        <ul>
+          <li>邮箱：hello@touziqui8.example</li>
+          <li>电话：400-000-0000</li>
+          <li>地址：城市中心商务区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 偷自区I8 · 保留所有权利</span>
+      <span>本页内容为偷自区I8 品牌信息展示</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"偷自区I8",
+  "url":"https://www.touziqui8.example/",
+  "description":"偷自区I8 品牌官方网站，提供品牌官网策划、内容运营、视觉设计与用户体验优化服务。",
+  "contactPoint":[{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@touziqui8.example",
+    "telephone":"400-000-0000",
+    "availableLanguage":"zh-CN"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"偷自区I8 主要服务哪些类型的客户？","acceptedAnswer":{"@type":"Answer","text":"偷自区I8 主要服务希望把品牌讲清楚的企业与机构，包括初创品牌、成长型企业以及需要更新线上表达的成熟组织。"}},
+    {"@type":"Question","name":"一个品牌官网项目通常需要多长时间？","acceptedAnswer":{"@type":"Answer","text":"根据内容准备程度与栏目复杂度，常见周期在两到六周之间。"}},
+    {"@type":"Question","name":"官网上线后还需要持续维护吗？","acceptedAnswer":{"@type":"Answer","text":"需要。偷自区I8 建议保持稳定的资讯更新与季度内容复核。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .news-card');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyHint.hidden = visible !== 0;
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var cur = parseInt(n.textContent, 10);
+      if(btn.classList.contains('liked')){
+        n.textContent = cur - 1;
+        btn.classList.remove('liked');
+      } else {
+        n.textContent = cur + 1;
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('ctaEmail').value.trim();
+    if(!val){
+      formMsg.textContent = '请先填写邮箱或手机号，方便偷自区I8 顾问与你联系。';
+      return;
+    }
+    formMsg.textContent = '提交成功，感谢关注偷自区I8，我们会尽快与你联系。';
+    form.reset();
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.main a');
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive);
+  setActive();
+})();
+</script>
+</body>
+</html>
